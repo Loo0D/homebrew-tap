@@ -1,28 +1,28 @@
 class Vidbmcp < Formula
   desc "VI DB MCP server — Vantage Intelligence source-catalog tools"
   homepage "https://github.com/VantageI/vidbmcp"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.1_darwin_arm64"
-      sha256 "71f7ff9b152b03c30766c55bc3e2a4c1784a59412669751bd1636902736ec9ec"
+      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.2_darwin_arm64"
+      sha256 "acb1b06124245378d92472c1cbdbc67ca8f3cfd62e419216ddd995e0b982fa9c"
     end
     on_intel do
-      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.1_darwin_amd64"
-      sha256 "20e75b0163f9f0607406b36aff2466d01df08760877fc6755dc47324b7a1c13f"
+      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.2_darwin_amd64"
+      sha256 "2052375951fa8c671a90c82f01dd031d64c190c818f1073f5fd72b25e27e1c1b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.1_linux_arm64"
-      sha256 "5b44838c5b9aaabd33e621d2d3dd96fb2766dea209066e56c0778780f48e2af9"
+      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.2_linux_arm64"
+      sha256 "510d048144ec0407059828a0ac7ccc0176f5beb9917667417a23b11423c79e5b"
     end
     on_intel do
-      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.1_linux_amd64"
-      sha256 "6cfe79dc25e81fbe148fcfdeccdea81ac84b9063f96bf3df5c48ec8f0f935f4d"
+      url "https://tap-ozoxoz.t3.tigrisfiles.io/vidbmcp_0.2.2_linux_amd64"
+      sha256 "6176049dc3ac5537bf4cfb851c263b2a686350a97d6705726cb6a77443090cdc"
     end
   end
 
